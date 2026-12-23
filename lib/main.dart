@@ -2,7 +2,7 @@ import 'package:device_preview/device_preview.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:iot/firebase_options.dart';
-import 'package:iot/home_screen.dart';
+import 'package:iot/screens/home_screen.dart';
 import 'package:iot/testt.dart';
 
 void main() async {
@@ -30,8 +30,8 @@ class MyApp extends StatelessWidget {
 
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      //home: HomeScreen(),
-      home: Testt(),
+      home: HomeScreen(),
+      // home: Testt(),
     );
   }
 }

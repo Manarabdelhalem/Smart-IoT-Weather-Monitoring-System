@@ -29,3 +29,29 @@ Widget build(BuildContext context) {
   );
 }
 }
+
+
+              // const SizedBox(height: 30),
+              // const Text(
+              //   "Quick Actions",
+              //   style: TextStyle(
+              //     color: AppColor.headerTextColor,
+              //     fontSize: 20,
+              //     fontWeight: FontWeight.bold,
+              //   ),
+              // ),
+              // const SizedBox(height: 15),
+
+              // // Horizontal Actions
+              // Row(
+              //   children: [
+              //     Expanded(
+              //       child: _buildActionButton("Update Data", Icons.refresh),
+              //     ),
+              //     const SizedBox(width: 10),
+              //     Expanded(
+              //       child: _buildActionButton("History", Icons.history),
+              //     ),
+              //   ],
+              // ),
+              // const SizedBox(height: 20),
